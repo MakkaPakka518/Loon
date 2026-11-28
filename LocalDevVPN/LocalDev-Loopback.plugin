@@ -1,0 +1,12 @@
+#!name = LocalDev 本机回环
+#!desc = 让访问 10.7.0.1 的应用连回本机，替代 LocalDevVPN。启用期间关闭 Loon 隧道的 IPv6 地址。
+#!system = iOS,iPadOS
+#!loon_version = 3.5.3(1007)
+
+[General]
+include-tun = 10.7.0.1/32
+skip-proxy = 10.7.0.1
+ipv6-vif = off
+
+[IP Rewrite]
+10.7.0.1 = reflect
