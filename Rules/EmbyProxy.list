@@ -59,7 +59,7 @@ DOMAIN,emby.levilde.bond
 DOMAIN,embygy.ichinosekotomi.com
 DOMAIN,emby.dnscf.dpdns.org
 DOMAIN,zhousanwan.xyz
-DOMAIN,lite.liminalnet.com
+DOMAIN-SUFFIX,liminalnet.com
 DOMAIN-SUFFIX,28.al
 DOMAIN,emby1.69yun69.com
 DOMAIN,emby.aurx.top
